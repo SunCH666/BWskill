@@ -1,0 +1,4 @@
+interface:
+  display_name: "BWskill"
+  short_description: "蒸馏抖音内容，并调用BW个人方法论完成创作、诊断与产品化"
+  default_prompt: "使用 $bwskill 按照我的个人知识体系诊断选题并生成可转化的房产内容。"

@@ -1,0 +1,12 @@
+# Local extraction outputs and source media
+output/
+tools/
+*.mp4
+*.wav
+*.part
+
+# Temporary and generated files
+.openai.yaml.corrupt-backup
+__pycache__/
+*.py[cod]
+
